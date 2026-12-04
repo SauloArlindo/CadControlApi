@@ -22,3 +22,47 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Java
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Pacotes compilados
+*.jar
+*.war
+*.nar
+*.ear
+
+# IDEs e editores
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários
+*.tmp
+*.swp
+*.bak
+
+# Configurações locais e credenciais
+.env
+.env.*
+!.env.example
+
+# Spring Boot - configurações locais
+application-local.properties
+application-dev.properties
+
