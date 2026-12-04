@@ -80,7 +80,7 @@ Requisição:
 {
   "name": "Carlos",
   "aniversario": "2000-10-02",
-  "cpfCnpj": "12390220690"
+  "cpfCnpj": "999999999999"
 }
 ```
 
@@ -91,7 +91,7 @@ Exemplo de resposta:
   "id": 1,
   "name": "Carlos",
   "aniversario": "2000-10-02",
-  "cpfCnpj": "12390220690"
+  "cpfCnpj": "9999999999999"
 }
 ```
 
